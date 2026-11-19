@@ -147,9 +147,9 @@ def load_xyz(filename):
 
 
 # Wczytanie trzech chmur punktow
-floor = load_xyz("powierzchnia_pozioma.xyz")
-wall = load_xyz("powierzchnia_pionowa.xyz")
-cylinder = load_xyz("powierzchnia_cylindryczna.xyz")
+floor = load_xyz("../lab1/powierzchnia_pozioma.xyz")
+wall = load_xyz("../lab1/powierzchnia_pionowa.xyz")
+cylinder = load_xyz("../lab1/powierzchnia_cylindryczna.xyz")
 
 # Polaczenie chmur w jeden zbior punktow
 all_points = np.vstack((floor, wall, cylinder))

@@ -35,9 +35,9 @@ def load_xyz(filename):
 # 2. WCZYTANIE TRZECH CHMUR PUNKTOW
 # ============================================================
 
-powierzchnia_pozioma = load_xyz("powierzchnia_pozioma.xyz")
-powierzchnia_pionowa = load_xyz("powierzchnia_pionowa.xyz")
-powierzchnia_cylindryczna = load_xyz("powierzchnia_cylindryczna.xyz")
+powierzchnia_pozioma = load_xyz("../lab1/powierzchnia_pozioma.xyz")
+powierzchnia_pionowa = load_xyz("../lab1/powierzchnia_pionowa.xyz")
+powierzchnia_cylindryczna = load_xyz("../lab1/powierzchnia_cylindryczna.xyz")
 
 print("Wczytano pliki XYZ:")
 print("Pozioma:", len(powierzchnia_pozioma), "punktow")
