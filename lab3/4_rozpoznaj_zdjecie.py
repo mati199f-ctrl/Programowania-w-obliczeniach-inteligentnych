@@ -73,6 +73,6 @@ def trenuj_i_przypisz_kategorie(
 if __name__ == "__main__":
     trenuj_i_przypisz_kategorie(
         plik_csv="cechy_tekstur.csv",
-        sciezka_nowego_zdjecia="zdjecia_testowe/pozniej_szafa_drewno2.jpg",  # Podaj ścieżkę do swojego zdjęcia testowego
+        sciezka_nowego_zdjecia="pozniej_zdjecia_testowe/pozniej_nowe_dywan.jpg",  # Podaj ścieżkę do swojego zdjęcia testowego
         rozmiar_probki=(128, 128),
     )
